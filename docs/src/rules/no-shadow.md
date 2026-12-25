@@ -303,11 +303,13 @@ Examples of **correct** code for the `{ "ignoreOnInitialization": true }` option
 const x = foo(x => x)
 
 const y = (y => y)()
+
+const z = new Promise(z => z)
 ```
 
 :::
 
-The rationale for callback functions is the assumption that they will be called during the initialization, so that at the time when the shadowing variable will be used, the shadowed variable has not yet been initialized.
+The rationale for callback functions and constructor callbacks is the assumption that they will be called during the initialization, so that at the time when the shadowing variable will be used, the shadowed variable has not yet been initialized.
 
 ### ignoreTypeValueShadow
 
