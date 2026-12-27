@@ -13,7 +13,7 @@ eleventyNavigation:
 
 ## Set Up ESLint MCP Server in VS Code
 
-To use MCP servers in VS Code, you must have the [Copilot Chat](https://code.visualstudio.com/docs/copilot/copilot-chat) extension installed. After that, follow these steps so add the ESLint MCP server:
+To use MCP servers in VS Code, you must have the [Copilot Chat](https://code.visualstudio.com/docs/copilot/copilot-chat) extension installed. After that, follow these steps to add the ESLint MCP server:
 
 ### 1. Create MCP Configuration File
 
